@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "ideavo-nextjs",
+      "name": "salon-nexus-prototype",
       "dependencies": {
         "@hookform/resolvers": "^5.2.2",
         "@ideavo/webpack-tagger": "^1.0.1",
