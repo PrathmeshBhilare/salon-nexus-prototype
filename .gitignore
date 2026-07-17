@@ -113,3 +113,13 @@ $RECYCLE.BIN/
 
 # Ideavo specific
 .ideavo/project
+
+# OpenNext
+.open-next
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+
+!.env.example
