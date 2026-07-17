@@ -21,42 +21,42 @@ export const services: Service[] = [
     name: "Signature Haircut",
     description:
       "Consultation, precision cut, wash, and finish tailored to your face shape and lifestyle.",
-    price: "from $85",
+    price: "from ₹1,200",
     duration: "60 min",
   },
   {
     name: "Balayage & Highlights",
     description:
       "Hand-painted, sun-kissed dimension with a gloss treatment for luminous, lived-in color.",
-    price: "from $220",
+    price: "from ₹3,500",
     duration: "180 min",
   },
   {
     name: "Color & Gloss",
     description:
       "Full coverage or creative color with a bespoke toner to reveal your perfect shade.",
-    price: "from $140",
+    price: "from ₹2,000",
     duration: "120 min",
   },
   {
     name: "Blowout & Styling",
     description:
       "Salon-grade blow-dry, curls, or an updo for events, photoshoots, or a fresh confidence boost.",
-    price: "from $65",
+    price: "from ₹900",
     duration: "45 min",
   },
   {
     name: "Keratin Smoothing",
     description:
       "Frizz-reducing treatment that leaves hair silky, manageable, and easy to style for weeks.",
-    price: "from $280",
+    price: "from ₹4,500",
     duration: "150 min",
   },
   {
     name: "Bridal & Events",
     description:
       "On-site or in-salon bridal hair, trials, and a full bridal party beauty experience.",
-    price: "from $180",
+    price: "from ₹3,000",
     duration: "90 min",
   },
 ];
@@ -142,7 +142,7 @@ export const faqs: Faq[] = [
   {
     question: "Where are you located and is there parking?",
     answer:
-      "We're in the heart of SoHo, NYC, steps from the subway. Street parking is limited, but several paid garages are within a block.",
+      "We're in the heart of Bandra West, Mumbai, a short walk from the station. Street parking is limited, but paid lots are within a block.",
   },
   {
     question: "What brands do you use?",
@@ -157,9 +157,9 @@ export const faqs: Faq[] = [
 ];
 
 export const contactInfo = {
-  phone: "(212) 555-0199",
+  phone: "+91 98765 43210",
   email: "hello@lumiere.studio",
-  address: "128 Greene Street, SoHo, New York, NY",
+  address: "128 MG Road, Bandra West, Mumbai, MH",
   hours: [
     { day: "Tue – Fri", time: "10am – 8pm" },
     { day: "Saturday", time: "9am – 6pm" },

@@ -61,7 +61,7 @@ export function Footer() {
       <div className="border-t border-primary-foreground/15">
         <div className="mx-auto flex w-full max-w-7xl flex-col items-center justify-between gap-2 px-4 py-6 text-xs text-primary-foreground/60 sm:flex-row sm:px-6 lg:px-8">
           <p>© {new Date().getFullYear()} Lumière Hair Studio. All rights reserved.</p>
-          <p>Designed with care in New York City.</p>
+          <p>Designed with care in Mumbai.</p>
         </div>
       </div>
     </footer>

@@ -21,7 +21,7 @@ export function Hero() {
         <div className="max-w-2xl text-primary-foreground">
           <p className="animate-fade-up flex items-center gap-2 text-xs font-medium uppercase tracking-extra text-primary-foreground/80">
             <Sparkles className="size-4" />
-            SoHo · New York City
+            Bandra · Mumbai
           </p>
           <h1
             className="animate-fade-up font-display text-5xl font-medium leading-[1.05] text-balance sm:text-6xl lg:text-7xl"

@@ -37,7 +37,7 @@ export function About() {
                 15+
               </p>
               <p className="text-xs uppercase tracking-wide text-muted-foreground">
-                Years in SoHo
+                Years in Mumbai
               </p>
             </div>
           </div>
